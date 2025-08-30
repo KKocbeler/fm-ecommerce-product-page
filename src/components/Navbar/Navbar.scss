@@ -5,6 +5,7 @@ nav {
     gap: 3rem;
     padding: 2rem 0;
     position: relative;
+    border-bottom: 1px solid var(--grayish-blue);
     .nav-logo {
         button {
             display: none;
@@ -60,7 +61,7 @@ nav {
             .product-count {
                 position: absolute;
                 top: -40%; right: -.6rem;
-                padding: .2rem .5rem;
+                padding: .2rem .45rem;
                 background-color: var(--orange);
                 border-radius: 50%;
                 font-size: .75rem;

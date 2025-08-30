@@ -115,6 +115,15 @@ main {
         padding: 1rem;
         color: var(--black);
         font-weight: 700;
+        opacity: 1;
+        transition: all .2s ease;
+
+        &:hover {
+            opacity: .9;
+        }
+        &:active {
+            transform: scale(.95);
+        }
 
         &::before {
           content: "";
@@ -202,8 +211,8 @@ main {
         }
 
         .add {
-          width: 100%;
-          margin-top: 1rem;
+            width: 100%;
+            margin-top: 1rem;
         }
       }
     }

@@ -58,6 +58,7 @@ function App() {
                 return [...prev, { ...product, quantity: qty}]
             }
         })
+        setQuantity(0);
     }
     return (
         <div className='container'>
